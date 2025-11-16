@@ -1,0 +1,26 @@
+    # macOS specific files
+    .DS_Store
+    .AppleDouble
+    .LSOverride
+
+    # Thumbnails
+    ._*
+
+    # Xcode
+    *.xcodeproj/xcuserdata/
+    *.xcworkspace/xcuserdata/
+    *.xcscmblueprint/
+    *.xccheckout/
+    *.xcsettings/
+    *.xcodesamplecode/
+    DerivedData/
+    build/
+
+    # Package Manager
+    .build/
+    Package.pins
+    Package.resolved
+
+    # Other common files
+    .localized
+    Icon?
